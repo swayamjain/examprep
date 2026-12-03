@@ -2,6 +2,7 @@
 // Curated by Swayam Jain
 
 import { predictivePaper } from './predictivePaper.js';
+import { cheatSheetPaper } from './cheatSheetPaper.js';
 import { paper2024_1 } from './paper2024_1.js';
 import { paper2025_2 } from './paper2025_2.js';
 import { paper2024_3 } from './paper2024_3.js';
@@ -22,6 +23,7 @@ export const constiLaw1 = {
   },
   papers: [
     predictivePaper,
+    cheatSheetPaper,
     paper2024_1,
     paper2025_2,
     paper2024_3,
